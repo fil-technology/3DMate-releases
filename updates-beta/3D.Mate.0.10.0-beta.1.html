@@ -1,0 +1,18 @@
+<h2>3D Mate 0.10.0 beta 1</h2>
+<p>A test build for the beta channel. It stops making new models 30 days after it was built, so install the next beta when it arrives. Without a tester code it uses the normal trial and licence.</p>
+<ul>
+<li>A new look: the Library, the editor and Settings have been redesigned. Group models into project folders.</li>
+<li>Imported models keep their own size. STL, GLB, glTF and USD files export to STL and 3MF at the size the file declares or implies, instead of being resized to 100 mm, and imported STL files are no longer stood on end. STL is read as millimetres.</li>
+<li>OBJ and PLY files have no unit. Their numbers are read as millimetres, so check the size before printing.</li>
+<li>Photo Scans keep the coordinates the scan produced instead of being resized to 100 mm. Their real-world accuracy is not measured: compare a known dimension before relying on it.</li>
+<li>If you printed an imported model or a scan from an earlier version, export it again before printing. Models made from a picture still default to 100 mm, and you can choose any size.</li>
+<li>USDZ exports of imported STL and OBJ files now have the right size in AR.</li>
+<li>Every STL, 3MF, GLB and USDZ export is measured after it is written. If it does not match, the export stops and any existing file with that name is kept.</li>
+<li>STL and 3MF exports report how many separate objects and connected bodies they contain. An export is the model as it stands, never a print plate.</li>
+<li>Forge (optional, off until you turn it on in Settings): let Claude Code, Codex and other agents use 3D Mate, including exact-size CAD parts from an optional CAD engine download.</li>
+</ul>
+<h3>Known issues</h3>
+<ul>
+<li>Agents may see a wrong warning that a STEP file does not declare millimetres when the unit appears late in a large file. The file itself is correct.</li>
+<li>3D Mate checks file dimensions only. It does not slice, and it never claims a part will fit or is ready to print.</li>
+</ul>
