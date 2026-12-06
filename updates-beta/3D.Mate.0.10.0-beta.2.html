@@ -1,0 +1,17 @@
+<h2>3D Mate 0.10.0 beta 2</h2>
+<p>A test build for the beta channel with fixes and security improvements for agent connections. It stops making new models 30 days after it was built. Without a tester code it uses the normal trial and licence.</p>
+<ul>
+<li>Agent approvals now belong to the program that connects, checked with its code signature, not to the name it reports. Another program that uses an approved agent's name is asked about as a new agent, and a program you blocked stays blocked under any name.</li>
+<li>If you approved an agent in beta 1, Claude Code and Codex keep their approval. Other agents are asked about once more.</li>
+<li>New permission: Read files on this Mac. An agent that wants to open a model or image from outside 3D Mate's own folders asks first and shows the file. You can set it to Allow or Never per agent in Settings &rsaquo; Agents.</li>
+<li>CAD scripts and pipelines run with tighter limits: they cannot start other programs, have limits on processor time and file size, and links in their output are never followed.</li>
+<li>Space bar previews of 3D files never load anything from the internet.</li>
+<li>STEP files that declare millimetres late in the file are no longer reported as missing a unit.</li>
+<li>Export reports now say why a size counts as verified or not, use cleaner numbers after a resize, and keep notes up to date after a unit change.</li>
+<li>CAD parts and pipeline results keep their type after going back to an earlier version and forward again.</li>
+</ul>
+<h3>Known issues</h3>
+<ul>
+<li>3D Mate checks file dimensions only. It does not slice, and it never claims a part will fit or is ready to print.</li>
+<li>Engines moved to their own drive in this version look missing if you go back to 0.9.329. The files are kept; they return when you update again.</li>
+</ul>
