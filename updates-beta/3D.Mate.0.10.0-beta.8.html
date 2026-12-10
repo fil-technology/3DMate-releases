@@ -1,0 +1,19 @@
+<h2>3D Mate 0.10.0 beta 8</h2>
+<p>A test build for the beta channel, the candidate for 0.10.0. It stops making new models 30 days after it was built. Without a tester code it uses the normal trial and licence.</p>
+<ul>
+<li>New first run: a short setup that picks where models are stored, offers an engine to download, and shows what agents may do. Nothing is granted unless you allow it.</li>
+<li>The sidebar shows small cards for what to do next (finish setup, try an example, check a model's print size). They tick off as you use them and move on by themselves.</li>
+<li>Settings can be searched, and every page and row has its own icon.</li>
+<li>Agent access is grouped into Projects and creation, Tools and resources, and Sensitive access. Every permission can still be set on its own, and changing a level always shows what changes first.</li>
+<li>Shift or Command click picks several models and projects in the sidebar, for export, move or delete in one go. A picked project's models are shown but not selected, and a delete that reaches a project names it and asks first.</li>
+<li>Six more camera motions for video: Four sides, Figure eight, Tumble, From below, Close-up and Ellipse. Orbit, Reveal, Tumble and Figure eight also let you choose the direction.</li>
+<li>Cleaner meshes: TRELLIS.2 and Pixal3D no longer leave dark speckles from flipped faces, Hi3DGen drops the loose skin left outside the surface, and SAM3D removes floating thin slivers (engine update 2026.12.09).</li>
+<li>Files without their own shading data, such as many CAD exports, now look crisp on screen instead of streaked. Exported files are unchanged.</li>
+<li>If a licence has ended, 3D Mate now says why (expired, disabled or no longer active) instead of a general message.</li>
+</ul>
+<h3>Known issues</h3>
+<ul>
+<li>3D Mate checks file dimensions only. It does not slice, and it never claims a part will fit or is ready to print.</li>
+<li>OBJ files have no unit. A Photo Scan's OBJ keeps the scan's own numbers (metres), so a slicer may open it very small; use STL or 3MF for printing.</li>
+<li>Engines moved to their own drive in this version look missing if you go back to 0.9.329. The files are kept; they return when you update again.</li>
+</ul>
