@@ -1,0 +1,16 @@
+<h2>3D Mate 0.10.0 beta 10</h2>
+<p>A test build for the beta channel, the candidate for 0.10.0. It stops making new models 30 days after it was built. Without a tester code it uses the normal trial and licence.</p>
+<ul>
+<li>An imported GLB now plays its own animation in the viewer, with the Play and Pause control, like an animated USDZ. Exporting it as GLB keeps the animation; USDZ, OBJ, STL, PLY and 3MF exports do not carry motion.</li>
+<li>File › Open Project… now opens 3D model files too (GLB, glTF, USDZ, OBJ, STL, PLY), not only 3D Mate projects. There is also a new File › Import 3D Models… command.</li>
+<li>Right-click a project and choose Import Models… to add one or more model files straight into it. Importing while a project is open puts the models in that project.</li>
+<li>With several models picked in the sidebar, Delete… from the right-click menu deletes all of them after one confirmation, like Move to Project. Models still generating are left out.</li>
+<li>Everything from beta 9: agents setup in Settings › Agents, the check on the last sidebar card, drops into the open project, multi-select Move, and clearer messages when an agent can't read a file.</li>
+</ul>
+<h3>Known issues</h3>
+<ul>
+<li>3D Mate checks file dimensions only. It does not slice, and it never claims a part will fit or is ready to print.</li>
+<li>STEP files can't be imported; 3D Mate only writes STEP from its own CAD parts.</li>
+<li>OBJ files have no unit. A Photo Scan's OBJ keeps the scan's own numbers (metres), so a slicer may open it very small; use STL or 3MF for printing.</li>
+<li>Engines moved to their own drive in this version look missing if you go back to 0.9.329. The files are kept; they return when you update again.</li>
+</ul>
