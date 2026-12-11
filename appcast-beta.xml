@@ -3,6 +3,39 @@
     <channel>
         <title>3D Mate</title>
         <item>
+            <title>0.10.0-beta.11</title>
+            <pubDate>Fri, 11 Dec 2026 22:39:00 +0200</pubDate>
+            <sparkle:version>350.11</sparkle:version>
+            <sparkle:shortVersionString>0.10.0-beta.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>3D Mate 0.10.0 beta 11</h2>
+<p>A test build for the beta channel. It stops making new models 30 days after it was built. Without a tester code it uses the normal trial and licence.</p>
+<ul>
+<li>Videos and GIFs can play a model's own animation. For an animated model, the Video panel has a Play the model's animation switch; turn it off to keep the model in its first pose. The camera keeps every moving part in frame.</li>
+<li>Models whose file says Z is up (common from CAD and Blender) no longer lie on their side in videos, stills and new thumbnails.</li>
+<li>Videos and stills of an imported animated GLB now use the same file the viewer shows.</li>
+<li>The video preview card uses much less of the Mac while it plays, so the rest of the window stays responsive.</li>
+<li>glTF files (.gltf with their buffers and textures beside them) import with their animation, like GLB.</li>
+<li>Everything from beta 10: GLB animation playback, File › Import 3D Models…, Import Models… on a project, and Delete for several picked models.</li>
+</ul>
+<h3>Known issues</h3>
+<ul>
+<li>3D Mate checks file dimensions only. It does not slice, and it never claims a part will fit or is ready to print.</li>
+<li>STEP files can't be imported; 3D Mate only writes STEP from its own CAD parts.</li>
+<li>Thumbnails made before this beta for Z-up models keep their old sideways picture.</li>
+<li>Engines moved to their own drive in this version look missing if you go back to 0.9.329. The files are kept; they return when you update again.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D.Mate.0.10.0-beta.11.zip" length="29021375" type="application/octet-stream" sparkle:edSignature="dp9AZYKfxWbKZfQsjf0hBQsoHVgptElSpXs+mOQ1U3kAXPZpM3GD9lxlX1qJRoqJLsx6NmulrTfSoSPn8aGoDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.11-350.10.delta" sparkle:deltaFrom="350.10" length="2372306" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="thqyv9ZqJfvz3BwXfUcC+mANLmrjAiVXktqBi/kNobHk2P2c7O6SA66s4INa4gmjghPSkEN05IcQ9uXr/GLQBA=="/>
+                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.11-350.9.delta" sparkle:deltaFrom="350.9" length="2640682" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qXzq/c7dYkK9x4praHbvzMzYDY5YZhVX9UlrDl63goPK9E63uHqrZWUcksRULpoOAYHshItO4POJVBnLQQ4pAA=="/>
+                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.11-350.8.delta" sparkle:deltaFrom="350.8" length="2907942" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HoxiNLW3DgiCRZAyBbFMdmY0j2/vXxkNtp6gs7zD6wK4ODXqqrIz64OqLELS8GhLdeO4WQtH0A1VpX/4oxVKCw=="/>
+                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.11-350.6.delta" sparkle:deltaFrom="350.6" length="5072990" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gFTcMb1V8AdBsgySQAM6GnsCc00Q4t8ydjyrQiF4vsGrlXXa1Gtpx8bgiRibgYpdAk6QDLsRUbawN8YYpyY+BA=="/>
+                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.11-350.5.delta" sparkle:deltaFrom="350.5" length="5087330" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="e6JpTKK0fo+JJFOKGZHLtM254y+CnOge6FLnbpi6YlkTmPrbJ6U175jNQJeeT35z9fpK8OqJwVq9oXiNWASbAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.10.0-beta.10</title>
             <pubDate>Fri, 11 Dec 2026 21:46:14 +0200</pubDate>
             <sparkle:version>350.10</sparkle:version>
@@ -64,41 +97,6 @@
                 <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.9-350.5.delta" sparkle:deltaFrom="350.5" length="4982450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qG3UYu83TlEX7Z6D6p6vXTQMI6erhYzncxi2/HMESG4+bLz7jV9ZfUxmuqVdZYLbs1qTHuzcOTz1+11WLBLhBg=="/>
                 <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.9-350.4.delta" sparkle:deltaFrom="350.4" length="4983026" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="p9qpR6k9S5GQ3hW9L2yQLrA7hDkFafddjAz/2OxFOARF+IKrb6cKSLhSAEFg1ZIA4deuAFz3egP3HBZfy9MACQ=="/>
                 <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.9-350.3.delta" sparkle:deltaFrom="350.3" length="5763314" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4wek+xZ3CLXUUEIjueLrf0h6AwBpbGVi1h0B5vEd5VQiPlqj386UENgVZ1PL1mBG9IdjPnyhlCztQSkSDaJeAw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.10.0-beta.8</title>
-            <pubDate>Wed, 09 Dec 2026 22:12:01 +0200</pubDate>
-            <sparkle:version>350.8</sparkle:version>
-            <sparkle:shortVersionString>0.10.0-beta.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>3D Mate 0.10.0 beta 8</h2>
-<p>A test build for the beta channel, the candidate for 0.10.0. It stops making new models 30 days after it was built. Without a tester code it uses the normal trial and licence.</p>
-<ul>
-<li>New first run: a short setup that picks where models are stored, offers an engine to download, and shows what agents may do. Nothing is granted unless you allow it.</li>
-<li>The sidebar shows small cards for what to do next (finish setup, try an example, check a model's print size). They tick off as you use them and move on by themselves.</li>
-<li>Settings can be searched, and every page and row has its own icon.</li>
-<li>Agent access is grouped into Projects and creation, Tools and resources, and Sensitive access. Every permission can still be set on its own, and changing a level always shows what changes first.</li>
-<li>Shift or Command click picks several models and projects in the sidebar, for export, move or delete in one go. A picked project's models are shown but not selected, and a delete that reaches a project names it and asks first.</li>
-<li>Six more camera motions for video: Four sides, Figure eight, Tumble, From below, Close-up and Ellipse. Orbit, Reveal, Tumble and Figure eight also let you choose the direction.</li>
-<li>Cleaner meshes: TRELLIS.2 and Pixal3D no longer leave dark speckles from flipped faces, Hi3DGen drops the loose skin left outside the surface, and SAM3D removes floating thin slivers (engine update 2026.12.09).</li>
-<li>Files without their own shading data, such as many CAD exports, now look crisp on screen instead of streaked. Exported files are unchanged.</li>
-<li>If a licence has ended, 3D Mate now says why (expired, disabled or no longer active) instead of a general message.</li>
-</ul>
-<h3>Known issues</h3>
-<ul>
-<li>3D Mate checks file dimensions only. It does not slice, and it never claims a part will fit or is ready to print.</li>
-<li>OBJ files have no unit. A Photo Scan's OBJ keeps the scan's own numbers (metres), so a slicer may open it very small; use STL or 3MF for printing.</li>
-<li>Engines moved to their own drive in this version look missing if you go back to 0.9.329. The files are kept; they return when you update again.</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D.Mate.0.10.0-beta.8.zip" length="28920747" type="application/octet-stream" sparkle:edSignature="dIVyn+5b+9dQRMqo96nMtxnHTN9RqNYY+DKRShzEtteVNpsmPKjIQgCYyyvfhAQZq9cIBQ7jeaileY3xgCg1Cw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.8-350.6.delta" sparkle:deltaFrom="350.6" length="4920018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FGQgcD4bCGnPSN95O0/aFc9lSpgi7CSPTvphirTNoI21M6ub3nzWCrUcphqTTQ2r0WAU6l5Mz3zC6ZqbD938AQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.8-350.5.delta" sparkle:deltaFrom="350.5" length="4923950" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eK+TDYM0GXNfAHQ6T2V/bys6ZxMibvuAto/cDJ+j6wB0wUCpeO6Ca1B0u6NcY2jr19vjS3bpcZPKTOhwMkNqAA=="/>
-                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.8-350.4.delta" sparkle:deltaFrom="350.4" length="4945202" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JzsIv86VCyIo80rk1bfoDXDcp//OLJ1Hsg9A8+5fuYHeCPcT/r/PTm6YSeyWv1nHT7gJJgtRcQs+AtlQ8YTYDw=="/>
-                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.8-350.3.delta" sparkle:deltaFrom="350.3" length="5703398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+TNSHQHLr3YkNMOP0tRCfWM1+qBYVLRZf6unQSyCXt8dWGInD/vdrJwmMEaW24jfu/kdJDvGmgzmWLeFs8IiDQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.8-350.2.delta" sparkle:deltaFrom="350.2" length="6024222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EhyrWBPrHAmlYeeG4PuK2ZJMDrYSSMy7LhGZtKjv+7j72qrjhFKzls1DXgVfZoAtRnbcfmFam9O8P+EFqRL8Bg=="/>
             </sparkle:deltas>
         </item>
     </channel>
