@@ -3,6 +3,37 @@
     <channel>
         <title>3D Mate</title>
         <item>
+            <title>0.10.0-beta.13</title>
+            <pubDate>Sat, 12 Dec 2026 16:48:15 +0200</pubDate>
+            <sparkle:version>350.13</sparkle:version>
+            <sparkle:shortVersionString>0.10.0-beta.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>3D Mate 0.10.0 beta 13</h2>
+<p>A test build for the beta channel. It stops making new models 30 days after it was built. Without a tester code it uses the normal trial and licence.</p>
+<ul>
+<li>The What's New tour turns its model smoothly instead of in small jumps.</li>
+<li>Swipe left or right with two fingers on the trackpad to move between What's New pages.</li>
+<li>Everything from beta 12: the Turn section in the Look tab (Tip, Roll, Spin, Reset) for models that come out facing the wrong way. Exported model files keep their own orientation.</li>
+</ul>
+<h3>Known issues</h3>
+<ul>
+<li>3D Mate checks file dimensions only. It does not slice, and it never claims a part will fit or is ready to print.</li>
+<li>STEP files can't be imported; 3D Mate only writes STEP from its own CAD parts.</li>
+<li>Thumbnails made before beta 11 for Z-up models keep their old sideways picture until you turn or reset the model.</li>
+<li>Engines moved to their own drive in this version look missing if you go back to 0.9.329. The files are kept; they return when you update again.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D.Mate.0.10.0-beta.13.zip" length="20452641" type="application/octet-stream" sparkle:edSignature="lg5Y5G5W89TrErCxHQnLmsnrkryet5J/c5LlBm2RbYmQbrGC0JvOtVFIqNONchou3NlSvgeIwXmb5U2vdY1IAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.13-350.12.delta" sparkle:deltaFrom="350.12" length="754750" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="71WOMs9u7cVTc3uG5sLGb/qrPqU7UDzQfPt2qEfoh6ZdXviSuyZHG9x+rTVqScEWRHjmExU95yXfo4MNviWHAQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.13-350.11.delta" sparkle:deltaFrom="350.11" length="1001562" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KASY7e7ELQPNx359pza8NH53OUvPaxDL8HTr2e1Cw/Q/kzi5oEUfLne6THmwRU6tSrsoXqlVBvyvmozzhG1qBg=="/>
+                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.13-350.10.delta" sparkle:deltaFrom="350.10" length="1184058" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tTH/cgiSZderRxngotXpiuSCJ0YgqmQuxlkVl8uGjABTP4EJve3lT0GzAiRW2XRFPshaIGdPe7xztU9KQoV2Dg=="/>
+                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.13-350.9.delta" sparkle:deltaFrom="350.9" length="1331726" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vXGY2B7LLf5DBg0cYeta8GDpUmQqG/YFtNrBv7bDmeC/2/mqYUXL8iEdWCr+z8SHB/dbPUMVkPFsIuuNyaxYDQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.13-350.8.delta" sparkle:deltaFrom="350.8" length="1424874" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RvkTLRK638w/28wiwWDrEBilGP0M8c7gLSf9jOoXPloSCfQsHqyRShbJNje4/Pu1jVH8aRN7ukxKu2iluP1YCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.10.0-beta.12</title>
             <pubDate>Sat, 12 Dec 2026 13:16:35 +0200</pubDate>
             <sparkle:version>350.12</sparkle:version>
