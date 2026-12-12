@@ -3,6 +3,39 @@
     <channel>
         <title>3D Mate</title>
         <item>
+            <title>0.10.0-beta.14</title>
+            <pubDate>Sat, 12 Dec 2026 18:56:43 +0200</pubDate>
+            <sparkle:version>350.14</sparkle:version>
+            <sparkle:shortVersionString>0.10.0-beta.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>3D Mate 0.10.0 beta 14</h2>
+<p>A test build for the beta channel. It stops making new models 30 days after it was built. Without a tester code it uses the normal trial and licence.</p>
+<ul>
+<li>Licensing now runs on our new shared licence system. Your existing licence carries over automatically: there is nothing to re-enter, and it keeps working offline as before.</li>
+<li>Clearer licence messages. If a key is already in use on another Mac, belongs to a different product, or the licence server cannot be reached, 3D Mate says so and tells you what to do next. Copy Diagnostics in the Licence sheet copies a short report for support, without your key or email.</li>
+<li>The Welcome screen shows the Engineer and Collaborate pictures in full, and their notes no longer get cut off.</li>
+<li>The "Or ask your agent" example in an empty Library shows a different idea each time you open 3D Mate.</li>
+<li>Everything from beta 13: a smoother What's New tour with two-finger swipe between pages, and the Turn section in the Look tab.</li>
+</ul>
+<h3>Known issues</h3>
+<ul>
+<li>3D Mate checks file dimensions only. It does not slice, and it never claims a part will fit or is ready to print.</li>
+<li>STEP files can't be imported; 3D Mate only writes STEP from its own CAD parts.</li>
+<li>If you go back to an older 3D Mate more than 30 days after updating, it may ask to check your licence again once. Your licence is not lost.</li>
+<li>Engines moved to their own drive in this version look missing if you go back to 0.9.329. The files are kept; they return when you update again.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D.Mate.0.10.0-beta.14.zip" length="21033660" type="application/octet-stream" sparkle:edSignature="MA12N8WNNLZJ+F7vSOeGwqViuUrTFNTQbqFn+c37HNoZtezS81661Ureu7Uq/PeHH0Rky86VFKwT1C76GmAyDg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.14-350.13.delta" sparkle:deltaFrom="350.13" length="1733066" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6vUWbt4CtR1TD2JjUxmFSYuKxELR3Wa+/jMRjGRAJaGTX+k0A9akCtWT2JddGooamrHE9IngE33a+Eqp6t4mDQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.14-350.12.delta" sparkle:deltaFrom="350.12" length="1793178" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="u0HwkDNtKihRx095hpD1iFp8wT63QUJxL+tGdsRRO+ZZpIrGN53+AZHN252DAFYFjBn0Fw8omBOX96P3rsJPCw=="/>
+                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.14-350.11.delta" sparkle:deltaFrom="350.11" length="1904406" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="98zMX6yBa+DXdgHP+z1Kvy2umcGGzd0OsHKemWQU+Zi9OTA3BPa+MY3NmqLdehyArKUlS2apuwO/HhrGOkNMDQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.14-350.10.delta" sparkle:deltaFrom="350.10" length="2005874" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VTnF1b/o1t4xcb/lXCnv3wkD1D/Fy8ZIaLJ0HzJKiKCAwCOxk0P8DeqzFsZgHAhx+RpiLGxVfIR5XIuAgiU4AA=="/>
+                <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates-beta/3D%20Mate350.14-350.9.delta" sparkle:deltaFrom="350.9" length="2084838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HPk6tqzlcAHbzobSsu0fphNRdLknK2C+XvuMn0YHLiK4bQ+R9a4U9ysvYeg0bbeyV21DW1SigmpXyEgEyZF4Ag=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.10.0-beta.13</title>
             <pubDate>Sat, 12 Dec 2026 16:48:15 +0200</pubDate>
             <sparkle:version>350.13</sparkle:version>
