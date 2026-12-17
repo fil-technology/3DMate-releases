@@ -20,6 +20,42 @@
                 <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates/3D%20Mate351-346.delta" sparkle:deltaFrom="346" length="6074834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rx0igfd6oqIQrv1/Aw6YamO3laIaoqZY6UKkmRjvrAVjkjtce88Rjnic2II6vuiK4lI9p/RtCYOHUIAgQVMRBA=="/>
                 <enclosure url="https://raw.githubusercontent.com/fil-technology/3DMate-releases/main/updates/3D%20Mate351-345.delta" sparkle:deltaFrom="345" length="6068090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="afs33oR4zdhmv/jyvSt14MkG/pB6jmleU4Cia4RRtdlvAdz0ge6/wNi7vdYL9P1RL2oWMMpm5jL8W2zTTwr+CQ=="/>
             </sparkle:deltas>
+            <description><![CDATA[<h2>3D Mate 0.10.0</h2>
+<p>A redesigned 3D Mate, exports that keep their own size and are measured after they are written, and AI Agents: let Claude Code, Codex and other agents work with your models.</p>
+<h3>Important if you printed from an earlier version</h3>
+<p>Versions before 0.10.0 (0.9.329 and earlier) resized imported STL, OBJ, PLY, GLB, glTF and USD files, and Photo Scans, to 100 mm when exporting STL or 3MF, and could stand imported STL files on end. Photo Scan exports could also come out distorted. If you printed one of those, its size or shape may be wrong.</p>
+<p>What to do: open each affected model in 0.10.0 and export it again, then compare a known dimension in your slicer before printing. Your models themselves were never changed; only the exported files were. If you reduced a scan with Smart Optimize, export from the original scan. Models made from an image are not affected (100 mm by default, any size you choose).</p>
+<ul>
+<li>A new look: the Library, the editor and Settings have been redesigned, and a short tour shows what is new. Open it again any time from Help › What's New in 3D Mate.</li>
+<li>Projects: group models into project folders.</li>
+<li>Imported models keep their own size. STL, GLB, glTF and USD files export to STL and 3MF at the size the file declares or implies, instead of being resized to 100 mm, and imported STL files are no longer stood on end.</li>
+<li>Photo Scans keep the size they were reconstructed at. That size is not calibrated, so compare a known dimension before relying on it.</li>
+<li>Photo Scan exports are fixed. STL, 3MF, PLY and OBJ exports of a Photo Scan could come out as a distorted version of the scan, OBJ files had no texture and 3MF files had no colour.</li>
+<li>Every STL, 3MF, GLB and USDZ export is measured after it is written. If it does not match, the export stops and any file already there is kept. STL and 3MF exports also report open edges and edges shared by three or more faces.</li>
+<li>USDZ exports of imported STL and OBJ files have the right size in AR.</li>
+<li>AI Agents (off until you turn them on in Settings › Agents): Claude Code, Codex and other MCP agents, such as Claude Desktop, can list, measure, render, import and export your models, make new ones and build exact-size CAD parts with the optional CAD engine. You approve each agent and choose what it may do; making models needs an active trial or licence.</li>
+<li>The Activity window shows what is running, queued and finished, and which agent started each job.</li>
+<li>Video export: the preview follows the Look you choose (material, exposure and environment), so the clip you see is the clip you get. Look changes made while exporting apply to the export only.</li>
+<li>Four new camera motions for video: Swing, Top down, Reveal and Low hero, each looping cleanly.</li>
+<li>More video directions: a Spiral can rise or descend, and Push in can pull out instead. The clip preview now plays smoothly at any length, follows the easing you pick, and changes without jumping when you adjust a setting.</li>
+<li>Engines can live on their own drive (Settings › Storage).</li>
+<li>Licensing now runs on our new shared licence system. Your existing licence carries over automatically: there is nothing to re-enter, and it keeps working offline as before.</li>
+<li>Clearer licence messages, and Copy Diagnostics in the Licence sheet copies a short report for support, without your key or email.</li>
+<li>Import 3D models from File › Import 3D Models…, from File › Open, or into a project with Import Models…. GLB and glTF files play their own animation in the viewer.</li>
+<li>Videos and GIFs can play a model's own animation, and models whose file says Z is up stand upright.</li>
+<li>Turn in the Look tab quarter-turns a model that comes out facing the wrong way, for the viewer, videos, images and its card. Exported model files keep their own orientation.</li>
+<li>Select several models to move or delete them together.</li>
+<li>3D Mate reminds you the day before your free trial ends, and a click opens Settings › Licences to buy or activate.</li>
+<li>Copy on the "ask your agent" idea now copies a full request that tells your agent to use 3D Mate's tools.</li>
+</ul>
+<h3>Good to know</h3>
+<ul>
+<li>3D Mate checks file dimensions only. It does not slice, and it never claims a part will fit or is ready to print.</li>
+<li>OBJ and PLY files have no unit. A Photo Scan's OBJ keeps the scan's own numbers (metres), so a slicer may open it very small; use STL or 3MF for printing.</li>
+<li>The CAD engine needs a Mac with Apple silicon and about 240 MB.</li>
+<li>Engines moved to their own drive look missing if you go back to 0.9.329. The files are kept; they return when you update again.</li>
+</ul>
+]]></description>
         </item>
         <item>
             <title>0.9.329</title>
